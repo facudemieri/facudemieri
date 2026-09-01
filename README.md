@@ -1,72 +1,57 @@
-# Facundo De Mieri
+## Facundo De Mieri
 
-Estudiante de Ingeniería en Sistemas con interés en el desarrollo de software y la construcción de aplicaciones utilizando buenas prácticas de programación.
+Estudiante avanzado de Ingeniería en Sistemas (UAI) — Buenos Aires, Argentina.
 
-Durante la carrera he trabajado principalmente con programación orientada a objetos, desarrollo en C# y bases de datos SQL Server, aplicando arquitecturas en capas para organizar la lógica de negocio y el acceso a datos.
+Desarrollo aplicaciones en C# y .NET aplicando arquitectura en capas y patrones 
+de diseño, con persistencia en SQL Server. Trabajo también con APIs REST en 
+ASP.NET Core, Entity Framework Core y PostgreSQL.
 
-## Tecnologías y conocimientos
+---
 
-### Lenguajes de programación
+## Tecnologías
 
-* C#
-* Python
-* SQL
+**Lenguajes** — C# · Python · SQL · JavaScript  
+**Stack** — .NET · WinForms · ADO.NET · ASP.NET Core · Entity Framework Core  
+**Bases de datos** — SQL Server · PostgreSQL · Stored Procedures · Modelado relacional  
+**Testing / DevOps** — xUnit · Moq · Docker · Git  
+**Metodologías** — POO · Arquitectura en capas · Patrones de diseño · REST · UML  
+**Herramientas** — Visual Studio · Enterprise Architect · Jira · WiX Toolset
 
-### Desarrollo de software
+---
 
-* Programación Orientada a Objetos
-* Arquitectura en capas (UI / BLL / DAL)
+## Proyectos destacados
 
-### Bases de datos
+### [AeroManager Pro](https://github.com/facudemieri/TD-DeMieri)
+Sistema de gestión de vuelos en C# WinForms con arquitectura de 6 capas 
+(GUI / BLL / DAL / BE / Services) y SQL Server. Proyecto integrador de 
+Ingeniería de Software desarrollado en equipo.
 
-* Microsoft SQL Server
-* Modelado relacional
-* Stored Procedures
-* Consultas SQL
+Incluye patrones Composite (jerarquía Rol/Patente/Familia) y Observer 
+(multi-idioma ES/EN/PT), login con control de intentos fallidos, 
+CryptoManager con SHA-256 y AES, dígito verificador (DVH/DVV), 
+backup/restore, log de auditoría e instalador con WiX Toolset.  
+Documentación completa en Enterprise Architect.
 
-### Análisis y diseño de sistemas
+`C#` `.NET WinForms` `SQL Server` `WiX Toolset` `Enterprise Architect`
 
-* Modelado de sistemas
-* Diagramas UML
-* Análisis de requerimientos
+### [Task Manager API](https://github.com/facudemieri/task-manager-api)
+API REST para gestión de proyectos y tareas con autenticación JWT. 
+Arquitectura en capas (Controllers / Services / Repositories), 
+tests unitarios, documentación Swagger y contenerización con Docker. 
+Deployada en Railway.
 
-### Redes y protocolos
+`ASP.NET Core 8` `Entity Framework Core` `PostgreSQL` `JWT` `xUnit` `Docker`
 
-* Conceptos de redes
-* Modelos OSI y TCP/IP
-* Protocolos de comunicación
+### [Factory Management System](https://github.com/facudemieri/Factory-Management-System)
+Aplicación de escritorio para la gestión de operaciones de una empresa 
+manufacturera: clientes, proveedores, compras, ventas, órdenes y producción. 
+Arquitectura en capas con stored procedures en SQL Server.
 
-### Herramientas
+`C#` `.NET WinForms` `SQL Server` `ADO.NET` `Stored Procedures`
 
-* Visual Studio
-* Enterprise Architect
-* Git
-
-**Conceptos**
-
-* Programación Orientada a Objetos
-* Arquitectura en capas (UI / BLL / DAL)
-* Modelado de bases de datos relacionales
-* Stored Procedures
-
-## Proyectos
-
-En este perfil se encuentran proyectos desarrollados durante la carrera, entre ellos:
-
-* Aplicaciones de escritorio en C#
-* Sistemas con persistencia en SQL Server
-* Implementación de lógica de negocio utilizando POO
-* Ejercicios de modelado y manipulación de datos
-
-Cada repositorio incluye documentación sobre su funcionamiento y la estructura del proyecto.
+---
 
 ## Contacto
 
-LinkedIn
-[www.linkedin.com/in/facudemieri](http://www.linkedin.com/in/facudemieri)
-
-Email
-[facudemieri10@gmail.com](mailto:facudemieri10@gmail.com)
-[facudemieri1@icloud.com](mailto:facudemieri1@icloud.com)
-
-
+LinkedIn — [linkedin.com/in/facudemieri](https://www.linkedin.com/in/facudemieri)  
+Email — facudemieri10@gmail.com
