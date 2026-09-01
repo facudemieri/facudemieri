@@ -21,7 +21,7 @@ ASP.NET Core, Entity Framework Core y PostgreSQL.
 
 ## Proyectos destacados
 
-### [AeroManager Pro](https://github.com/facudemieri/TD-DeMieri)
+### [AeroManager](https://github.com/facudemieri/TD-DeMieri)
 Sistema de gestión de vuelos en C# WinForms con arquitectura de 6 capas 
 (GUI / BLL / DAL / BE / Services) y SQL Server. Proyecto integrador de 
 Ingeniería de Software desarrollado en equipo.
